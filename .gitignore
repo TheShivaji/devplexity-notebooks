@@ -1,0 +1,29 @@
+# Dependencies and generated output
+**/node_modules/
+**/.next/
+**/dist/
+**/build/
+**/coverage/
+**/out/
+**/src/generated/prisma/
+*.tsbuildinfo
+
+# Local configuration and credentials
+.env
+.env.*
+**/.env
+**/.env.*
+!.env.example
+!**/.env.example
+*.pem
+*.key
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+*.log
+
+# Local tools, media edits and superseded ORM backups
+tools/
+video-edit/
+server/archive/
